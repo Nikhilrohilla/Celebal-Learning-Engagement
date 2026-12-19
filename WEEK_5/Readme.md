@@ -1,14 +1,12 @@
-# Week 5 - Task 2: Build Star Schema in MySQL
+# Week 5 - Yellow Taxi Data Warehouse
 
 ## Objective
 
-Build the Yellow Taxi dimensional star schema in MySQL using SQL.
+Build a dimensional data warehouse model using the Yellow Taxi dataset from Week 2.
 
-## Tables
+The Week 5 work includes:
 
-The schema will contain:
-
-- `dim_date`
-- `dim_zone`
-- `dim_payment`
-- `fact_trips`
+1. Designing a star schema.
+2. Building the schema in MySQL using SQL.
+3. Implementing SCD Type 2 on the zone dimension.
+4. Comparing normalized and dimensional data models.

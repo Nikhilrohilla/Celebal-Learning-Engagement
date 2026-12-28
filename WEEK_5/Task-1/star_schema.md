@@ -145,10 +145,4 @@ The grain of `fact_trips` is:
 
 This means every row in the fact table represents a single Yellow Taxi trip.
 
-## Summary
 
-The star schema contains one central fact table surrounded by three dimension tables.
-
-The fact table stores measurable trip information such as distance, fare, tip, tolls and total amount. The dimension tables provide descriptive information about the date, taxi zone and payment type.
-
-The zone dimension contains historical fields required for the SCD Type 2 implementation in Task 3.
